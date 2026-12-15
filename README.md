@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- MATRIX HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=BADRINATH009&fontSize=45&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=ENTER%20THE%20WORLD%20OF%20CODE&descAlignY=55&descSize=15" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=BADRINATH MOHAPATRA&fontSize=45&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=ENTER%20THE%20WORLD%20OF%20CODE&descAlignY=55&descSize=15" />
 
 <!-- TYPING ANIMATION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I+am+Badrinath;Web+Developer+in+Progress;Future+Game+Developer;Turning+Ideas+Into+Reality;Welcome+To+My+Digital+World" />
