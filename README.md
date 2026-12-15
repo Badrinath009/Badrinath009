@@ -14,9 +14,13 @@
 <h2 align="center">⚡ WHO AM I?</h2>
 
 
+<div align="center">
+
 # 👾 Hello, World! I'm Badrinath Mohapatra
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Web+Developer+in+Progress;Future+Game+Developer;Turning+Ideas+Into+Reality;Learning+Something+New+Every+Day" />
+
+</div>
 
 
 ---
