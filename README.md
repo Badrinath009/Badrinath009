@@ -18,7 +18,6 @@
 
 ---
 ## 🧑‍💻 About Me :-
----
 
 - 🌱 Currently learning **Web Development**
 - 🎮 Future **Game Developer**
