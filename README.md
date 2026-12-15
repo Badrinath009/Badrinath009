@@ -83,16 +83,6 @@
 </div>
 
 
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Badrinath009&theme=tokyonight&hide_border=true" />
-
-</div>
-
-
-
 ### 🟢 SYSTEM MESSAGE
 
 **"The only limit is the code you haven't written yet."**
