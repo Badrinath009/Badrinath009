@@ -14,15 +14,9 @@
 <h2 align="center">⚡ WHO AM I?</h2>
 
 
-const badrinath = {
-    name: "Badrinath",
-    username: "Badrinath009",
-    role: "Web Developer",
-    futureGoal: "Game Developer",
-    currentlyLearning: ["HTML", "CSS", "JavaScript"],
-    interestedIn: ["Web Development", "Game Development"],
-    motto: "Code. Create. Conquer."
-};
+# 👾 Hello, World! I'm Badrinath Mohapatra
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Web+Developer+in+Progress;Future+Game+Developer;Turning+Ideas+Into+Reality;Learning+Something+New+Every+Day" />
 
 
 ---
