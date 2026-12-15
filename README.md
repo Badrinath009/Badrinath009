@@ -30,11 +30,12 @@
 
 <h2 align="center">💻 TECHNOLOGIES & TOOLS</h2>
 
+## ⚡ Tech Stack
 <div align="center">
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,c,java,python&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,c&theme=dark" />
 
 ### Tools
 
