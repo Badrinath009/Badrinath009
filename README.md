@@ -13,7 +13,7 @@
 
 <h2 align="center">⚡ WHO AM I?</h2>
 
-```js
+
 const badrinath = {
     name: "Badrinath",
     username: "Badrinath009",
@@ -23,7 +23,7 @@ const badrinath = {
     interestedIn: ["Web Development", "Game Development"],
     motto: "Code. Create. Conquer."
 };
-```
+
 
 ---
 
