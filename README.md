@@ -14,7 +14,7 @@
 <h2 align="center">⚡ WHO AM I?</h2>
 
 
-👾 Hello, World! I'm Badrinath Mohapatra
+<h3 align="center">👾 Hello, World! I'm Badrinath Mohapatra</h3>
 
 
 ---
