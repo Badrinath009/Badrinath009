@@ -16,6 +16,14 @@
 
 <h3 align="center">👾 Hello, World! I'm Badrinath Mohapatra</h3>
 
+## 🧑‍💻 About Me :-
+
+- 🌱 Currently learning **Web Development**
+- 🎮 Future **Game Developer**
+- 💻 Interested in Software Development and Game Development
+- 🚀 Building projects and improving my skills
+- 🎯 Goal: Create amazing digital experiences
+
 
 ---
 
