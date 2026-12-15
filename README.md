@@ -1,68 +1,75 @@
 
 <div align="center">
 
-# 👾 Hello, World! I'm Badrinath Mohapatra
+<!-- MATRIX HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=BADRINATH009&fontSize=45&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=ENTER%20THE%20WORLD%20OF%20CODE&descAlignY=55&descSize=15" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Web+Developer+in+Progress;Future+Game+Developer;Turning+Ideas+Into+Reality;Learning+Something+New+Every+Day" />
-
-</div>
-
----
-
-## 🧑‍💻 About Me :-
-
-- 🌱 Currently learning **Web Development**
-- 🎮 Future **Game Developer**
-- 💻 Interested in Software Development and Game Development
-- 🚀 Building projects and improving my skills
-- 🎯 Goal: Create amazing digital experiences
-
----
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,php,c,git,github,vscode&theme=dark" />
+<!-- TYPING ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Hello%2C+World!+I+am+Badrinath;Web+Developer+in+Progress;Future+Game+Developer;Turning+Ideas+Into+Reality;Welcome+To+My+Digital+World" />
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">⚡ WHO AM I?</h2>
+
+```js
+const badrinath = {
+    name: "Badrinath",
+    username: "Badrinath009",
+    role: "Web Developer",
+    futureGoal: "Game Developer",
+    currentlyLearning: ["HTML", "CSS", "JavaScript"],
+    interestedIn: ["Web Development", "Game Development"],
+    motto: "Code. Create. Conquer."
+};
+```
+
+---
+
+<h2 align="center">💻 TECHNOLOGIES & TOOLS</h2>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+### Languages
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,c,java,python&theme=dark" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak
+<h2 align="center">🎯 CURRENT MISSION</h2>
+
+- 🌱 Learning Web Development.
+- ⚡ Improving my programming skills.
+- 🎮 Working towards becoming a Game Developer.
+- 🚀 Building projects and exploring new technologies.
+
+---
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/Badrinath009">
+<img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black" />
+</a>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-- 🎨 Web Development Projects
-- 🎮 Game Development Projects
-- 💻 Programming Experiments
-
----
-
 <div align="center">
 
-### 🌌 Keep Learning. Keep Building.
+### 🟢 SYSTEM MESSAGE
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=00F7FF&height=100&section=footer" />
+**"The only limit is the code you haven't written yet."**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003300,100:000000&height=120&section=footer" />
 
 </div>
