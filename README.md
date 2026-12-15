@@ -28,9 +28,9 @@
 
 ---
 
-<h2 align="center">💻 TECHNOLOGIES & TOOLS</h2>
 
-## ⚡ Tech Stack
+
+<h2 align="center">⚡ TECH STACK </h2>
 <div align="center">
 
 ### Languages
