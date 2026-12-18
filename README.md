@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=001A08&color=00FF41"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=999999&pause=999999&color=000000&center=true&vCenter=true&width=85&height=35&lines=ONLINE" />
 <img src="https://img.shields.io/badge/DEVELOPER-MODE-008F39?style=for-the-badge&labelColor=001A08&logoColor=000000"/>
 <img src="https://img.shields.io/badge/NEXT%20LEVEL-GAME%20DEV-00FF41?style=for-the-badge&labelColor=001A08&logoColor=000000"/>
 
