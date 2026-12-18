@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="[https://img.shields.io/badge/STATUS-LEARNING-9D4EDD?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/STATUS-LEARNING-9D4EDD?style=for-the-badge\&labelColor=10002B)"/> \<img src="[https://img.shields.io/badge/MINDSET-CREATIVE-00B4D8?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/MINDSET-CREATIVE-00B4D8?style=for-the-badge\&labelColor=10002B)"/> \<img src="[https://img.shields.io/badge/GOAL-GAME%20DEVELOPER-C77DFF?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/GOAL-GAME%20DEVELOPER-C77DFF?style=for-the-badge\&labelColor=10002B)"/>
+<img src="[https://img.shields.io/badge/STATUS-LEARNING-9D4EDD?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/STATUS-LEARNING-9D4EDD?style=for-the-badge\&labelColor=10002B)"/> \<img src="[https://img.shields.io/badge/MINDSET-CREATIVE-00B4D8?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/MINDSET-CREATIVE-00B4D8?style=for-the-badge\&labelColor=10002B)"/> <img src="[https://img.shields.io/badge/GOAL-GAME%20DEVELOPER-C77DFF?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/GOAL-GAME%20DEVELOPER-C77DFF?style=for-the-badge\&labelColor=10002B)"/>
 
 </div>
 
@@ -24,7 +24,7 @@
 
 </div>
 
-```js
+
 const developer = {
     name: "Badrinath Mohapatra",
     alias: "Badrinath009",
@@ -42,7 +42,7 @@ const developer = {
 };
 
 console.log("Welcome to my digital universe!");
-```
+
 
 ## ◈ 02 — ABOUT MY JOURNEY
 
@@ -84,7 +84,7 @@ console.log("Welcome to my digital universe!");
 
 </div>
 
-```bash
+
 $ developer --status
 
 [+] Learning new technologies...
@@ -93,7 +93,7 @@ $ developer --status
 [+] Preparing for game development...
 
 $ echo "Evolution in progress."
-```
+
 
 ---
 
