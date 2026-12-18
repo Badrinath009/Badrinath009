@@ -1,92 +1,139 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<!-- PURPLE CYBERPUNK HEADER -->
 
-<!-- MATRIX HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=BADRINATH%20MOHAPATRA&fontSize=42&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=ENTER%20THE%20WORLD%20OF%20CODE&descAlignY=55&descSize=15" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:5A189A,70:9D4EDD,100:00B4D8&height=220&section=header&text=BADRINATH%20MOHAPATRA&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=BEYOND%20THE%20BOUNDARIES%20OF%20CODE&descAlignY=57&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0:10002B,35:5A189A,70:9D4EDD,100:00B4D8\&height=220\&section=header\&text=BADRINATH%20MOHAPATRA\&fontSize=40\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=BEYOND%20THE%20BOUNDARIES%20OF%20CODE\&descAlignY=57\&descSize=14)" />
 
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Hello%2C+World!+This+is+Badrinath;Aspiring+Web+Developer;Future+Game+Developer;Turning+Ideas+Into+Reality;Welcome+To+My+Digital+World" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=C77DFF&center=true&vCenter=true&width=750&lines=Hello%2C+World!+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2800\&pause=900\&color=C77DFF\&center=true\&vCenter=true\&width=750\&lines=Hello%2C+World!+I)'m+Badrinath;Aspiring+Web+Developer+%F0%9F%92%BB;Future+Game+Developer+%F0%9F%8E%AE;Ideas+%E2%86%92+Code+%E2%86%92+Reality;Welcome+To+My+Digital+Universe" />
 
-</div>
+\<br>
 
----
+\<img src="[https://img.shields.io/badge/STATUS-LEARNING-9D4EDD?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/STATUS-LEARNING-9D4EDD?style=for-the-badge\&labelColor=10002B)"/> \<img src="[https://img.shields.io/badge/MINDSET-CREATIVE-00B4D8?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/MINDSET-CREATIVE-00B4D8?style=for-the-badge\&labelColor=10002B)"/> \<img src="[https://img.shields.io/badge/GOAL-GAME%20DEVELOPER-C77DFF?style=for-the-badge&labelColor=10002B](https://img.shields.io/badge/GOAL-GAME%20DEVELOPER-C77DFF?style=for-the-badge\&labelColor=10002B)"/>
 
-<h2 align="center">⚡ WHO AM I?</h2>
-
-
-<h3 align="center">👾 Hello, World! I'm Badrinath Mohapatra</h3>
-
----
-## 🧑‍💻 About Me :-
-
-- 🌱 Currently learning **Web Development**
-- 🎮 Future **Game Developer**
-- 💻 Interested in Software Development and Game Development
-- 🚀 Building projects and improving my skills
-- 🎯 Goal: Create amazing digital experiences
-
+\</div>
 
 ---
 
+\<h2 align="center">◈ 01 — THE DEVELOPER BEHIND THE SCREEN\</h2>
 
+\<div align="center">
 
-<h2 align="center">⚡ TECH STACK </h2>
-<div align="center">
+### 👾 Hello, I'm Badrinath Mohapatra
 
-### Languages
+*Not just learning to code. Learning to create things that don't exist yet.*
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,c&theme=dark" />
+\</div>
 
-### Tools
+```js
+const developer = {
+    name: "Badrinath Mohapatra",
+    alias: "Badrinath009",
+    currentFocus: "Web Development",
+    futureGoal: "Game Development",
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" />
+    interests: [
+        "Software Development",
+        "Web Technologies",
+        "Game Development",
+        "Creative Coding"
+    ],
 
-</div>
+    philosophy: "Imagine. Code. Create. Repeat."
+};
+
+console.log("Welcome to my digital universe!");
+```
+
+## ◈ 02 — ABOUT MY JOURNEY
+
+- 🌱 Currently exploring **Web Development**.
+- 🎮 Working towards becoming a **Game Developer**.
+- 💻 Interested in software, technology and creative development.
+- 🚀 Building projects and learning through experimentation.
+- 🧠 Turning programming concepts into practical skills.
 
 ---
 
-<h2 align="center">🎯 CURRENT MISSION</h2>
+\<h2 align="center">◈ 03 — MY TECH UNIVERSE\</h2>
 
-- 🌱 Learning Web Development.
-- ⚡ Improving my programming skills.
-- 🎮 Working towards becoming a Game Developer.
-- 🚀 Building projects and exploring new technologies.
+\<div align="center">
 
----
+### ⚡ Languages & Web Technologies
 
-<h2 align="center">🌐 CONNECT WITH ME</h2>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,php,c&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,c\&theme=dark)" />
 
-<div align="center">
+### 🛠️ Development Environment
 
-<a href="https://github.com/Badrinath009">
-<img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black" />
-</a>
-<a href="https://www.linkedin.com/in/badrinath-mohapatra-42464942b/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<img src="[https://skillicons.dev/icons?i=vscode,git,github,linux&theme=dark](https://skillicons.dev/icons?i=vscode,git,github,linux\&theme=dark)" />
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<h2 align="center">◈ 04 — CURRENT OPERATIONS\</h2>
 
+\<div align="center">
 
-## 📊 GitHub Statistics
+| SYSTEM           |   CURRENT STATUS  |
+| :--------------- | :---------------: |
+| HTML & CSS       |    🟢 Exploring   |
+| JavaScript       |    🟢 Learning    |
+| Programming in C |    🟢 Learning    |
+| Git & GitHub     |   🟢 Practicing   |
+| Game Development | 🔵 Future Mission |
 
-<div align="center">
+\</div>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Badrinath009&show_icons=true&theme=tokyonight&hide_border=true" />
+```bash
+$ developer --status
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Badrinath009&layout=compact&theme=tokyonight&hide_border=true" />
+[+] Learning new technologies...
+[+] Building development projects...
+[+] Improving problem-solving skills...
+[+] Preparing for game development...
 
-</div>
+$ echo "Evolution in progress."
+```
 
+---
 
-### 🟢 SYSTEM MESSAGE
+\<h2 align="center">◈ 05 — LET'S CONNECT\</h2>
 
-***"The only limit is the code you haven't written yet."***
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003300,100:000000&height=120&section=footer" />
+\<a href="[https://github.com/Badrinath009](https://github.com/Badrinath009)">
+\<img src="[https://img.shields.io/badge/GITHUB-10002B?style=for-the-badge&logo=github&logoColor=C77DFF](https://img.shields.io/badge/GITHUB-10002B?style=for-the-badge\&logo=github\&logoColor=C77DFF)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/badrinath-mohapatra-42464942b/](https://www.linkedin.com/in/badrinath-mohapatra-42464942b/)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
 
-</div>
+\</div>
+
+---
+
+\<h2 align="center">◈ 06 — GITHUB ANALYTICS\</h2>
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Badrinath009&show_icons=true&theme=synthwave&hide_border=true&bg_color=10002B&title_color=C77DFF&icon_color=00B4D8](https://github-readme-stats.vercel.app/api?username=Badrinath009\&show_icons=true\&theme=synthwave\&hide_border=true\&bg_color=10002B\&title_color=C77DFF\&icon_color=00B4D8)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Badrinath009&layout=compact&theme=synthwave&hide_border=true&bg_color=10002B&title_color=C77DFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Badrinath009\&layout=compact\&theme=synthwave\&hide_border=true\&bg_color=10002B\&title_color=C77DFF)"/>
+
+\<img width="95%" src="[https://streak-stats.demolab.com?user=Badrinath009&theme=synthwave&hide_border=true&background=10002B](https://streak-stats.demolab.com?user=Badrinath009\&theme=synthwave\&hide_border=true\&background=10002B)"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ◈ FINAL TRANSMISSION
+
+### *"The future belongs to those who create it."*
+
+**Think Beyond. Code Beyond. Create Beyond.**
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:5A189A,70:9D4EDD,100:00B4D8&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:10002B,35:5A189A,70:9D4EDD,100:00B4D8\&height=130\&section=footer)"/>
+
+\</div>
