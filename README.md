@@ -6,6 +6,8 @@
 <!-- TYPING ANIMATION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Hello%2C+World!+This+is+Badrinath;Aspiring+Web+Developer;Future+Game+Developer;Turning+Ideas+Into+Reality;Welcome+To+My+Digital+World" />
 
+<br>
+
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF41?style=for-the-badge&labelColor=001A08&logo=terminal&logoColor=00FF41"/>
 <img src="https://img.shields.io/badge/DEVELOPER-MODE-008F39?style=for-the-badge&labelColor=001A08"/>
 <img src="https://img.shields.io/badge/NEXT%20LEVEL-GAME%20DEV-00FF41?style=for-the-badge&labelColor=001A08"/>
